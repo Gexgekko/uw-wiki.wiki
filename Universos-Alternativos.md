@@ -1,0 +1,3 @@
+En un futuro se pretende incorporar sistemas de interacción entre diferentes universos, ampliando las posibilidades de desarrollo de universos completos ajenos a UW que se integren en la aplicación de forma jugable.
+
+No es un secreto que Universe Wanderers contará con numerosos Easter Eggs, entre ellos una posibilidad de encontrar elementos comunes con el universo creado por el mismo autor (Gexgekko), llamado Los Partechapas, en el que los jugadores podrán interactuar con los personajes del relato. Por ahora esto es anecdótico, pero con el sistema de universos enlazados podremos implementar relatos e historias más complejas.
